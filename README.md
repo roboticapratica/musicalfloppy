@@ -1,4 +1,5 @@
 ![GitHub](https://img.shields.io/github/license/roboticapratica/musicalfloppy)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat&logo=arduino&logoColor=white)
 
 # Metareciclagem - Projeto Musical Floppy Arduino
 Este tutorial ensina a reutilizar unidades antigas de disquete para reproduzir música usando o Arduino.
